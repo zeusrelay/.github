@@ -26,4 +26,5 @@ See the [docs](https://docs.zeusrelay.xyz) for the Gloas flow, builder integrati
 - Docs: https://docs.zeusrelay.xyz
 - X: https://x.com/zeusrelayxyz
 - Telegram: https://t.me/zeusrelay
+- Discord: https://zeus.page/discord
 - Email: contact@zeusrelay.xyz
