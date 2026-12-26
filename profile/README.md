@@ -1,6 +1,6 @@
 # Zeus Relay
 
-Zeus Relay is an MEV-Boost relay for Ethereum. It is open to every builder, does not filter transactions, and publishes every bid and delivery through a public data API. It runs [helix](https://github.com/gattaca-com/helix).
+An open Ethereum relay. Live on mainnet and Hoodi. No filtering. Every bid and delivery is published through a public data API. It runs [helix](https://github.com/gattaca-com/helix).
 
 ### Connect
 
